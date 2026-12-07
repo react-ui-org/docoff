@@ -2,4 +2,4 @@
 
 # This script is a wrapper around the `node` command that executes it within the Docker container.
 # Docker Socket is owned by root, so we need to use `sudo` to access it.
-sudo docker compose -p "$COMPOSE_PROJECT_NAME" exec node node "$@"
+exec sudo docker compose -p "$COMPOSE_PROJECT_NAME" exec node node "$@"
