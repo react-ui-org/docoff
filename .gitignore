@@ -1,3 +1,10 @@
+# Project
+/playwright-report
+/public/generated
+
+# Dependencies
+/node_modules
+
 # Local environment
 /.env*
 !/.env.dist
@@ -7,9 +14,23 @@
 /docker/*-devcontainer-local/*
 !/docker/*-devcontainer-local/Dockerfile.dist
 
-/node_modules
-/playwright-report
-/public/generated
-
+# Local AI assistant files
 /.claude/settings.local.json
 /CLAUDE.local.md
+
+# IDE
+/.idea/*
+!/.idea/runConfigurations/
+/*/**/.idea/
+/.vscode/*
+!/.vscode/tasks.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+npm-debug.log*
+
+# Placeholders of ignored directories
+!.gitkeep
