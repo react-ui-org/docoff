@@ -8,8 +8,8 @@ LOCK_HASH_FILE="node_modules/.package-lock-hash"
 # Parent directory of the script
 SCRIPT_DIR="$( cd "$( dirname "$0" )" && pwd )"
 
-# Change to the parent directory of the script
-cd "$SCRIPT_DIR/.."
+# Change to the root directory
+cd "$SCRIPT_DIR/../.."
 
 # Install dependencies if node_modules is missing or out of date
 CURRENT_HASH=$(sha256sum package-lock.json | awk '{print $1}')
@@ -17,7 +17,7 @@ if [ ! -d "node_modules" ]; then
   echo "Installing dependencies (node_modules directory is missing)..."
   npm ci
 elif [ ! -f "$LOCK_HASH_FILE" ]; then
-  echo "Installing dependencies (lockfile of package-lock.json is missing)..."
+  echo "Installing dependencies (hash of the installed package-lock.json is missing)..."
   npm ci
 elif [ "$(cat "$LOCK_HASH_FILE")" != "$CURRENT_HASH" ]; then
   echo "Installing dependencies (package-lock.json has changed)..."
@@ -28,6 +28,6 @@ fi
 echo "Building the application..."
 npm run build
 
-# Start the application
-echo "Starting the application..."
+# Start the development server or the build watcher of the project
+echo "Running npm start..."
 npm start

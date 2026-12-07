@@ -1,7 +1,12 @@
-.env
+# Local environment
+/.env*
+!/.env.dist
+!/.env.*.dist
 /docker-compose.yml
-/docker/docoff_devcontainer_local/*
-!/docker/docoff_devcontainer_local/Dockerfile.dist
+/docker-compose.yml.backup
+/docker/*-devcontainer-local/*
+!/docker/*-devcontainer-local/Dockerfile.dist
+
 /node_modules
 /playwright-report
 /public/generated
