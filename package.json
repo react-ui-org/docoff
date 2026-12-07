@@ -72,6 +72,7 @@
     "css-loader": "^7.1.5",
     "eslint": "^9.39.5",
     "jest": "^30.5.2",
+    "markdownlint-cli2": "^0.24.1",
     "style-loader": "^4.0.0",
     "webpack": "^5.112.2",
     "webpack-cli": "^7.3.1",
@@ -84,6 +85,7 @@
   },
   "scripts": {
     "build": "webpack --mode=production",
+    "lint:markdownlint": "markdownlint-cli2",
     "postinstall": "sh scripts/writeLockfileHash.sh",
     "prepublishOnly": "npm run build",
     "start": "webpack serve --mode=development",
