@@ -50,13 +50,13 @@
   },
   "scripts": {
     "build": "webpack --mode=production",
+    "lint": "npm run lint:eslint && npm run lint:markdownlint",
+    "lint:eslint": "eslint",
     "lint:markdownlint": "markdownlint-cli2",
     "postinstall": "sh scripts/writeLockfileHash.sh",
     "prepublishOnly": "npm run build",
     "start": "webpack serve --mode=development",
     "start:chrome": "sh ./tools/agents/mcps/chrome-host/start-host-chrome.sh",
-    "test": "npm run test:eslint && npm run test:jest",
-    "test:eslint": "eslint src",
     "test:jest": "jest"
   },
   "dependencies": {

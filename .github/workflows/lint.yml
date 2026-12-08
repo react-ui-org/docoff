@@ -22,5 +22,5 @@ jobs:
       - name: Install
         run: npm ci
 
-      - name: Test
-        run: npm run test:eslint
+      - name: Lint
+        run: npm run lint

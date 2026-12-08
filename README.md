@@ -369,7 +369,7 @@ Define `window.docoffConfig` **before** the Docoff bundle is loaded:
 
 **Build:** `npm run build`
 
-**Test:** `npm test`
+**Lint and test:** `npm run lint && npm run test:jest`
 
 ### Using Docker
 
