@@ -81,11 +81,9 @@
     "babel-loader": "^10.1.1",
     "babel-plugin-polyfill-corejs3": "^1.0.0",
     "babel-plugin-prismjs": "^2.1.0",
-    "css-loader": "^7.1.5",
     "eslint": "^9.39.5",
     "jest": "^30.5.2",
     "markdownlint-cli2": "^0.24.1",
-    "style-loader": "^4.0.0",
     "webpack": "^5.112.2",
     "webpack-cli": "^7.3.1",
     "webpack-dev-server": "^6.1.0"

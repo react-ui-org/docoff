@@ -21,9 +21,5 @@ export const moduleConfig = (environment) => ({
         },
       ],
     },
-    {
-      test: /\.css$/i,
-      use: ['style-loader', 'css-loader'],
-    },
   ],
 });
