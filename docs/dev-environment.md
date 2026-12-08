@@ -75,7 +75,8 @@ From inside the `devcontainer`:
 npm ci          # install dependencies
 npm run build   # build the library
 npm start       # start the webpack dev server on COMPOSE_WEB_SERVER_PORT (8080)
-npm test        # ESLint + Jest
+npm run lint    # ESLint + markdownlint
+npm run test:jest
 ```
 
 To have the `node` container install, build and serve automatically on start,
