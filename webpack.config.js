@@ -29,7 +29,17 @@ module.exports = (env, argv) => ({
       {
         exclude: /node_modules/,
         test: /\.(js|jsx)$/,
-        use: [{ loader: 'babel-loader' }],
+        use: [
+          {
+            loader: 'babel-loader',
+            options: {
+              // The Babel environment follows the webpack mode. Without it Babel falls back to `development`,
+              // and the automatic JSX runtime then emits `jsxDEV()` calls, which React does not provide
+              // in a production build.
+              envName: argv.mode,
+            },
+          },
+        ],
       },
       {
         test: /\.css$/i,
